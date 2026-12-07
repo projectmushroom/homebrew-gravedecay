@@ -1,8 +1,8 @@
 class GravedecayCompanion < Formula
   desc "User-scoped macOS Gravedecay companion"
   homepage "https://github.com/projectmushroom/gravedecay"
-  url "https://github.com/projectmushroom/gravedecay/archive/refs/tags/v0.38.0.tar.gz"
-  sha256 "b3eaea6572b632c9dee144d1f09b8e93bad00846072caac3a0c11d353618da6b"
+  url "https://github.com/projectmushroom/gravedecay/archive/refs/tags/v0.39.0.tar.gz"
+  sha256 "3be9d604fe9c2ec3e2586f5d933f090426f99b873aefd67dc18f0c3a9223a9f0"
   license "MIT"
 
   depends_on :macos
@@ -14,7 +14,7 @@ class GravedecayCompanion < Formula
   def install
     libexec.install "macos/gravedecay-mac", "macos/install.sh", "macos/status.sh", "macos/uninstall.sh"
     (bin/"gravedecay-mac").write_env_script libexec/"gravedecay-mac",
-                         GRAVEDECAY_MAC_BREW_TAG: "v0.38.0"
+                         GRAVEDECAY_MAC_BREW_TAG: "v0.39.0"
   end
 
   def caveats
